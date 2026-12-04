@@ -8,7 +8,9 @@
 > **Author**: Babatope Afolabi ([ORCID](https://orcid.org/0009-0002-9146-2587)) · cr8OS Foundation / Aevov Research
 
 > [!NOTE]
-> **Framework Status**: AUF is a highly plausible framework pending peer review and validation. It's gemoetric foundations are clearly emphasized here as the World's only geometrically validated Lattice basis : https://github.com/aevov/Worlds-Only-Geometric-Reasoning-Protocol
+> **Framework Status**: AUF is a highly plausible framework pending peer review but is being actively validated - in different forms - github.com/aevov. 
+>
+> Its geometric foundations are clearly emphasized here as the World's only geometrically validated Lattice basis : https://github.com/aevov/Worlds-Only-Geometric-Reasoning-Protocol
 
 
 
