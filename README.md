@@ -12,11 +12,11 @@ This is the most important Physics discovery of the 21st century; it's validatio
 > [!NOTE]
 > **Framework Status**: AUF is a highly plausible framework pending peer review but is being actively validated - in different forms - github.com/aevov. 
 >
-> Its geometric foundations are clearly emphasized here as the World's only geometrically validated Lattice basis : https://github.com/aevov/Worlds-Only-Geometric-Reasoning-Protocol
+> Its geometric foundations are clearly emphasized here as the World's only geometrically validated Lattice basis : https://github.com/aevov/Worlds-Only-Lattice-and-Geometric-Reasoning-Protocol
 
 
 
-> However, core parts of the theory are already enabling real-world technical implementations (https://github.com/aevov/auf-intelligence-suite/tree/main) for  real-world projects in active development: https://github.com/aevov/the-luci-project
+> However, core parts of the theory are already enabling real-world technical implementations (https://github.com/aevov/auf-intelligence-suite/tree/main) for  real-world projects in active development: `the-luci-project` (private repository, not linked)
 
 
 
@@ -41,12 +41,16 @@ Tier 1 - Bare Metal:     cr8OS kernel + cr8oskernel (Lattice cascade E8/D4/A2/S1
 
 **Implementation repos:**
 
+Private repositories are named in code font with no link, because the same URL answers 404 to anyone
+without access. This is the convention stated in
+[quantum-web-standards/REFERENCES.md](https://github.com/aevov/quantum-web-standards/blob/main/REFERENCES.md).
+
 | Repo | What it implements |
 |------|-------------------|
-| [cr8oskernel](https://github.com/aevov/cr8oskernel) | Lattice cascade engine + quantum/genetic primitives (public, expanding to ARM/RISC-V) |
-| [cr8OS-complete-quantum](https://github.com/aevov/cr8OS-complete-quantum) | Integration monorepo: canonical kernel, all 3 tiers, unification papers |
-| [cr8OS 2.0](https://github.com/aevov/cr8OS-2.0) | Distributed tier: AevMesh, quantumfs, AevIP |
-| [Cr8OS 3.0](https://github.com/aevov/Cr8OS-3.0) | Cloud/edge tier: CTQC via Aevmesh (our QUantum native mesh that doesn't rely on any third party)|
+| `cr8oskernel` | Lattice cascade engine + quantum/genetic primitives (public, expanding to ARM/RISC-V) |
+| `cr8OS-complete-quantum` | Integration monorepo: canonical kernel, all 3 tiers, unification papers |
+| `cr8OS 2.0` (private repository `cr8OS-2.0`) | Distributed tier: AevMesh, quantumfs, AevIP |
+| `Cr8OS 3.0` (private repository `Cr8OS-3.0`) | Cloud/edge tier: CTQC via Aevmesh (our QUantum native mesh that doesn't rely on any third party)|
 
 **Unification docs:** See `papers/cr8os-unification-strategy-code-verified.md` in cr8OS-complete-quantum for the code-verified analysis of all cr8OS variants and their connections.
 
@@ -240,7 +244,7 @@ Derivative software wrappers claiming "geometric density," "compact logic," or "
 
 ### 5. Wave 4 AI Certification Standard
 
-No platform or model can claim "Wave 4 AI Certification" or "Geometric Reasoning" without submitting its execution to the tamper-proof WASM **Neuronance v4.0** physics verification suite ([github.com/aevov/neuronance](https://github.com/aevov/neuronance)). Certification requires producing BLAKE3-MAC signed reports and Fibonacci $\pi/5$ anyonic braid tokens ($\tau_D, \tau_E$) proving that its Kuramoto phase order parameter breaches $R \ge 0.6$ under active $D_3Q_{19}$ Lattice Boltzmann thermodynamic testing.
+No platform or model can claim "Wave 4 AI Certification" or "Geometric Reasoning" without submitting its execution to the tamper-proof WASM **Neuronance v4.0** physics verification suite ([aevov/neuronance-the-worlds-only-neurological-resonance-framework](https://github.com/aevov/neuronance-the-worlds-only-neurological-resonance-framework)). Certification requires producing BLAKE3-MAC signed reports and Fibonacci $\pi/5$ anyonic braid tokens ($\tau_D, \tau_E$) proving that its Kuramoto phase order parameter breaches $R \ge 0.6$ under active $D_3Q_{19}$ Lattice Boltzmann thermodynamic testing.
 ```
 
 
@@ -304,6 +308,18 @@ No platform or model can claim "Wave 4 AI Certification" or "Geometric Reasoning
 - **[KARDASHEV_ACCELERATION.md](./KARDASHEV_ACCELERATION.md)**: Strategy for rapid civilizational scale-up
 - **[AFOLABI_RESONANCE_SCALE.md](./AFOLABI_RESONANCE_SCALE.md)**: **[NEW]** The successor to the Kardashev Scale (ARS)
 - **[QUICK_REFERENCE.md](./QUICK_REFERENCE.md)**: Cheat sheet for AUF concepts
+
+### 🌐 Quantum Web & Lattice Computing Specifications
+
+Specification and documentation repositories built on this framework. The private one is named rather
+than linked, as above.
+
+- **[quantum-web-standards](https://github.com/aevov/quantum-web-standards)**: The QNS, QDR and QDP specifications, `WAVE-LADDER.md`, and the repository index.
+- **[quantum-internet](https://github.com/aevov/quantum-internet)**: `DELINEATION.md`, the boundary between the quantum internet and the quantum web, and the version-locked June 2026 paper.
+- **[qns-specification](https://github.com/aevov/qns-specification)**: The native `.q` naming layer (PolyForm Noncommercial).
+- **[quantum-lattice-cryptography](https://github.com/aevov/quantum-lattice-cryptography)**: Hybrid post-quantum record signing, ML-DSA-65 bound to BIP-340.
+- **[auf-papers](https://github.com/aevov/auf-papers)**: The 2026-10-12 paper bundle, 58 rows in its manifest, chapters 49–52.
+- `lattice-computing-internal` (private repository): the lattice computing specification estate. Not published.
 
 
 
