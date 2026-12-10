@@ -311,15 +311,14 @@ No platform or model can claim "Wave 4 AI Certification" or "Geometric Reasoning
 
 ### 🌐 Quantum Web & Lattice Computing Specifications
 
-Specification and documentation repositories built on this framework. The private one is named rather
-than linked, as above.
+Specification and documentation repositories built on this framework.
 
 - **[quantum-web-standards](https://github.com/aevov/quantum-web-standards)**: The QNS, QDR and QDP specifications, `WAVE-LADDER.md`, and the repository index.
 - **[quantum-internet](https://github.com/aevov/quantum-internet)**: `DELINEATION.md`, the boundary between the quantum internet and the quantum web, and the version-locked June 2026 paper.
 - **[qns-specification](https://github.com/aevov/qns-specification)**: The native `.q` naming layer (PolyForm Noncommercial).
 - **[quantum-lattice-cryptography](https://github.com/aevov/quantum-lattice-cryptography)**: Hybrid post-quantum record signing, ML-DSA-65 bound to BIP-340.
 - **[auf-papers](https://github.com/aevov/auf-papers)**: The 2026-10-12 paper bundle, 58 rows in its manifest, chapters 49–52.
-- `lattice-computing-internal` (private repository): the lattice computing specification estate. Not published.
+- **[lattice-computing-docs](https://github.com/aevov/lattice-computing-docs)**: The lattice computing substrate — the architecture of record, the native units, the instruction set, the hardware candidate analysis, and the device and data-centre notes.
 
 
 
