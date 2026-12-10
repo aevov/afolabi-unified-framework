@@ -72,7 +72,7 @@
 | Aevov Unified Framework | https://github.com/aevov/afolabi-unified-framework | Central AUF orchestration |
 | AUF Intelligence Suite | https://github.com/aevov/auf-intelligence-suite | Runtime implementations |
 | Neuroresonance Theory | https://github.com/aevov/neuroresonance-theory | NRT + Wave classification |
-| The Luci Project | https://github.com/aevov/the-luci-project | Luci QPU source |
+| The Luci Project | `the-luci-project` (private repository, not linked) | Luci QPU source |
 | Aevov Web3 | https://github.com/aevov/Aevov-Web3 | Wave 3 NeuroSymbolic OS |
 | ResonancePhysics | https://github.com/aevov/ResonancePhysics | RP framework |
 | AUF Papers | https://github.com/aevov/auf-papers | 7-paper validation series |
@@ -149,7 +149,7 @@
 - DOI: 10.5281/zenodo.18913463 (RP — Wave 4 physics)
 - https://github.com/aevov/quantum-mirror-theory
 - https://github.com/aevov/afolabi-unified-framework
-- https://github.com/aevov/the-luci-project
+- `the-luci-project` (private repository, no public URL)
 - https://orcid.org/0009-0002-9146-2587
 - research@cr8os.com
 
