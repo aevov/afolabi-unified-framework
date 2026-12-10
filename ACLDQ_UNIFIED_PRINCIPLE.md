@@ -60,7 +60,7 @@ The principle is layer-agnostic. What changes between layers is the interpretati
 | Coherence | State encoding fidelity (dense/sparse/MPS/stabilizer) |
 | Compression | AVIF-LL, WebP-L, JXL-L, Zstd (layer-appropriate) |
 
-**Source:** `aura_rpp_private_core/cr8OS-2.0/quantum-supercomputer/acldq/include/acldq.h`
+**Source:** `acldq.h` in `aevov/aura_rpp_private_core` (private repository, not linked)
 
 ### 2.3 ACLDQ as Blueprint Format (Aura MER Layer)
 
@@ -73,7 +73,7 @@ The principle is layer-agnostic. What changes between layers is the interpretati
 | Coherence | Field density ρ_A and phase angle φ for transducer projection |
 | Density classes | Info (∞ B/g), Bio (10 GB/g), Engineered (1 MB/g), Bulk (1 KB/g) |
 
-**Source:** `aura_rpp_private_core/README.md §5.2`, `hardware/aft_e_retrofit/docs/ACLDQ_BLUEPRINT_FORMAT.md`
+**Source:** `aevov/aura_rpp_private_core`, README section 5.2 (private repository, not linked)
 
 ---
 

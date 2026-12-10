@@ -134,7 +134,7 @@ The Mirror Constant 𝕄 becomes the primary state parameter of the Resonon (Lay
 
 ## 4. Layer 3: Resonance Physics / RPU Primitives
 
-**Source:** `github.com/aevov/ResonancePhysics`, `aura_rpp_private_core/Luci-RPU/rpu-core/`
+**Source:** `github.com/aevov/ResonancePhysics`, `aevov/aura_rpp_private_core` (private repository, not linked)
 **Spec:** RPU_PRIMITIVES.md
 
 ### 4.1 The Resonon
@@ -200,7 +200,7 @@ The AFT-E shard codec (Layer 5) uses the Kuramoto coherence parameter K directly
 
 ## 5. Layer 4: cr8OS — The Information Layer
 
-**Source:** `github.com/aevov/aevovq3`, `luci-bpu/luciq3-core/`, `l3p/`
+**Source:** `aevov/aevovq3`, `luci-bpu/luciq3-core`, `l3p` (private repositories, not linked)
 **Live:** luci.aevov.com
 
 ### 5.1 The GRM Fold Pipeline
@@ -253,7 +253,7 @@ The Senton inference engine (Layer 6) hydrates from cr8OS model hub seeds. The `
 
 ## 6. Layer 5: Aura MER — The Physical Manifestation Protocol
 
-**Source:** `github.com/aevov/aura_rpp_private_core`
+**Source:** `aevov/aura_rpp_private_core` (private repository, not linked)
 **Status:** RESTRICTED / PRIVATE
 
 ### 6.1 AFT-E v2 Shard Codec
@@ -305,7 +305,7 @@ Enforced by mandatory `CHILD_TIER_DOWNRANK` chunk (0x21) accompanying every `MER
 
 ### 6.5 Hardware Platform
 
-Enclustra Andromeda XRU50 (Xilinx Zynq UltraScale+ RFSoC). Integrated RF-ADC ↔ RF-DAC closed loop is the Z_M phase-lock engine. No cryo, no photonic ring.
+An RFSoC-class board with an integrated RF-ADC ↔ RF-DAC closed loop drives the Z_M phase-lock engine. No cryo, no photonic ring.
 
 ### 6.6 Interface to Layer 6
 
@@ -315,7 +315,7 @@ The Aura MER physical layer provides the hardware substrate that the Senton infe
 
 ## 7. Layer 6: The Senton Inference Engine
 
-**Source:** `/home/baba/l3p/public/spu-ui-v2/`
+**Source:** `l3p` repository, `public/spu-ui-v2/` (private, not linked)
 **Live:** l3p.aevov.com/panel (SPU UI)
 
 ### 7.1 The Senton
@@ -478,10 +478,10 @@ All axioms together
 | AUF | `aevov/afolabi-unified-framework` | AXIOMS.md, MANIFESTATION_PIPELINE.md, SENTIENCE_PHYSICS.md |
 | QMT | `aevov/quantum-mirror-theory` | theory/QUANTUM_MIRROR_THEORY.md, paper/quantum_mirror_theory.tex |
 | RP/RPU | `aevov/ResonancePhysics` | RPU_PRIMITIVES.md, rpu_primitives.py |
-| cr8OS | `aevov/aevovq3`, `luci-bpu/luciq3-core` | src/xor.rs, src/fold.rs, src/seed.rs |
-| Aura MER | `aevov/aura_rpp_private_core` | hardware/aft_e_retrofit/, Luci-RPU/rpu-core/ |
-| Senton | `l3p/public/spu-ui-v2/` | senton-primitives.js, senton-inference-decoder.js, senton-spu-bridge.js |
-| Papers | `aevov/auf-papers`, `cr8OS-complete-quantum/papers/` | 48 chapters, paper6-wave4-resonance-architecture.md |
+| cr8OS | `aevov/aevovq3` (private repository) | Not published |
+| Aura MER | `aevov/aura_rpp_private_core` (private repository) | Not published |
+| Senton | `l3p` (private repository) | Not published |
+| Papers | `aevov/auf-papers`, `cr8OS-complete-quantum` (private repository) | 48 chapters in the public papers repository |
 
 ---
 

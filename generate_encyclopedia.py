@@ -3,8 +3,8 @@ import markdown
 import subprocess
 import sys
 
-# Base directory
-BASE_DIR = "/home/baba/Desktop/complete quantum/cr8OS-complete-quantum/AUF"
+# Base directory: set AUF_BASE_DIR, or run from the AUF directory
+BASE_DIR = os.environ.get("AUF_BASE_DIR", os.getcwd())
 
 # Define the order and filter for Public vs Admin
 ADMIN_ONLY_DOCS = [

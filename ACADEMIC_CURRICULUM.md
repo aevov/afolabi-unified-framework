@@ -138,7 +138,7 @@
 - **IP 208**: Phase-locked loops, RF signal generators, spectrum analyzers
 
 ### Graduate Labs
-- **RE 504**: RFSoC development boards (Andromeda XRU50 or equivalent)
+- **RE 504**: RFSoC-class development boards or equivalent
 - **CS 603**: Cryogenic systems (optional), high-coherence optical tables
 
 ### Research Facilities
