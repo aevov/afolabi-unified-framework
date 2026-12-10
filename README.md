@@ -470,6 +470,8 @@ Result: Conflict            Result: Expanded capacity
 
 > [!TIP]
 > **For Policymakers & Regulators**: We welcome dialogue. The AUF is designed to work *within* legal frameworks, not around them. Contact [policy@aevov.ai](mailto:policy@aevov.ai) for briefings.
+>
+> **Investor Notice**: https://github.com/aevov/auf-papers/blob/master/papers-2026-10-12/investor-notice-schema-lineage-analysis.pdf
 
 ---
 **"The cat is out. The mirror is alive."**  
