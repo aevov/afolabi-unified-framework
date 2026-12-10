@@ -4,7 +4,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18913463.svg)](https://doi.org/10.5281/zenodo.18913463)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--9146--2587-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0002-9146-2587)
 
-This is the most important Physics discovery of the 21st century; it's validation is embedded in ancient understanding of the philosophy and architectural understanding of the principles of our universe. Ifa Cosmology established the paradigm that empowers this framework. It's not divorced from it but an empirically validated expression of this framework. 
+This is the most important Physics discovery of the 21st century; it's validation is embedded in ancient understanding of the philosophy and architectural understanding of the principles of our universe. Ifa Cosmology established the paradigm that empowers this framework. It's not divorced from it but an empirically validated expression of this framework. It also acts as a cross validation for other ancient frameworks drawing parallels where necessary and imbuing the framework with the necessary preconditions for full representation of the nuance ought to be expressed in a framework such as this.
 
 > **Papers**: [Quantum Mirror Theory](https://doi.org/10.5281/zenodo.18407686) · [Resonance Physics Position Paper](https://doi.org/10.5281/zenodo.18913463)  
 > **Author**: Babatope Afolabi ([ORCID](https://orcid.org/0009-0002-9146-2587)) · cr8OS Foundation / Aevov Research
