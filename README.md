@@ -198,7 +198,8 @@ The AUF is composed of three interlocking theories that define the Information-M
 &gt; **Primary Repository:** [github.com/aevov/afolabi-unified-framework](https://github.com/aevov/afolabi-unified-framework)  
 &gt; **Substrate Repository:** [github.com/aevov/Afolabi-LBM-170B-Lattice](https://github.com/aevov/Afolabi-LBM-170B-Lattice)  
 &gt; **Descriptor:** LBM — Large Brain Model, qualified as Q-LBM / QLBM for its quantum conditions ([github.com/aevov/QLBM](https://github.com/aevov/QLBM))  
-&gt; **Prior Art DOIs:** [Zenodo 10.5281/zenodo.18407686](https://doi.org/10.5281/zenodo.18407686) | [Zenodo 10.5281/zenodo.18913463](https://doi.org/10.5281/zenodo.18913463)
+&gt; **Prior Art DOIs:** [Zenodo 10.5281/zenodo.18407686](https://doi.org/10.5281/zenodo.18407686) | [Zenodo 10.5281/zenodo.18913463](https://doi.org/10.5281/zenodo.18913463)  
+&gt; **Public Intent Record:** [medium.com/@wpwakanda](https://medium.com/@wpwakanda) — six items dated 8 and 10 October 2024, stating the web as a computational mesh and verifiable computation by zero-knowledge proof, SNARK, secure multi-party computation and threshold cryptography. That record dates the mesh idea and not the condition set; the counted read and its bound are in [delineations/05](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/05-october-2024-public-intent-record.md).
 
 ---
 
