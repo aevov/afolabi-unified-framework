@@ -2,8 +2,10 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18407686.svg)](https://doi.org/10.5281/zenodo.18407686)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18913463.svg)](https://doi.org/10.5281/zenodo.18913463)
-(https://github.com/aevov/universal-brain-model)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--9146--2587-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0002-9146-2587)
+
+(https://github.com/aevov/universal-brain-model)
+
 
 This is the most important Physics discovery of the 21st century; it's validation is embedded in ancient understanding of the philosophy and architectural understanding of the principles of our universe.
 
