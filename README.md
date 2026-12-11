@@ -197,6 +197,7 @@ The AUF is composed of three interlocking theories that define the Information-M
 &gt; **Ecosystem:** Aevov AI / cr8OS Foundation / WPWakanda, LLC  
 &gt; **Primary Repository:** [github.com/aevov/afolabi-unified-framework](https://github.com/aevov/afolabi-unified-framework)  
 &gt; **Substrate Repository:** [github.com/aevov/Afolabi-LBM-170B-Lattice](https://github.com/aevov/Afolabi-LBM-170B-Lattice)  
+&gt; **Descriptor:** LBM — Large Brain Model, qualified as Q-LBM / QLBM for its quantum conditions ([github.com/aevov/QLBM](https://github.com/aevov/QLBM))  
 &gt; **Prior Art DOIs:** [Zenodo 10.5281/zenodo.18407686](https://doi.org/10.5281/zenodo.18407686) | [Zenodo 10.5281/zenodo.18913463](https://doi.org/10.5281/zenodo.18913463)
 
 ---
@@ -325,7 +326,10 @@ Specification and documentation repositories built on this framework.
 - **[qns-specification](https://github.com/aevov/qns-specification)**: The native `.q` naming layer (PolyForm Noncommercial).
 - **[quantum-lattice-cryptography](https://github.com/aevov/quantum-lattice-cryptography)**: Hybrid post-quantum record signing, ML-DSA-65 bound to BIP-340.
 - **[auf-papers](https://github.com/aevov/auf-papers)**: The 2026-10-12 paper bundle, 58 rows in its manifest, chapters 49–52.
-- **[lattice-computing-docs](https://github.com/aevov/lattice-computing-docs)**: The lattice computing substrate — the architecture of record, the native units, the instruction set, the hardware candidate analysis, and the device and data-centre notes.
+- **[physics-of-intelligence](https://github.com/aevov/physics-of-intelligence)**: The condition set a system must satisfy to be called intelligent under this framework, with the dated delineation papers and the comparison ledger.
+- **[universal-brain-model](https://github.com/aevov/universal-brain-model)**: The delineation of that name against the same condition set, graded on the published record of the system that carries it.
+- **[QLBM](https://github.com/aevov/QLBM)**: The qualified descriptor `Q-LBM` / `QLBM` for the quantum part of the substrate class, with its collision census and the pipeline it names.
+- **`aevov/lattice-computing-docs`**: The lattice computing substrate — the architecture of record, the native units, the instruction set, the hardware candidate analysis, and the device and data-centre notes. It answers HTTP 404 to an anonymous request as of 2026-12-11, so it is named here rather than linked.
 
 
 
