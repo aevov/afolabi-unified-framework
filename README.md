@@ -327,6 +327,7 @@ Specification and documentation repositories built on this framework.
 - **[qns-specification](https://github.com/aevov/qns-specification)**: The native `.q` naming layer (PolyForm Noncommercial).
 - **[quantum-lattice-cryptography](https://github.com/aevov/quantum-lattice-cryptography)**: Hybrid post-quantum record signing, ML-DSA-65 bound to BIP-340.
 - **[auf-papers](https://github.com/aevov/auf-papers)**: The 2026-10-12 paper bundle, 58 rows in its manifest, chapters 49–52.
+- **[philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence)**: The seven position papers that the condition set in `physics-of-intelligence` formalises, with the lineage, attribution, prior-art and provenance records, and the gate clause that grades the direction of the derivation.
 - **[physics-of-intelligence](https://github.com/aevov/physics-of-intelligence)**: The condition set a system must satisfy to be called intelligent under this framework, with the dated delineation papers and the comparison ledger.
 - **[universal-brain-model](https://github.com/aevov/universal-brain-model)**: The delineation of that name against the same condition set, graded on the published record of the system that carries it.
 - **[QLBM](https://github.com/aevov/QLBM)**: The qualified descriptor `Q-LBM` / `QLBM` for the quantum part of the substrate class, with its collision census and the pipeline it names.
@@ -335,9 +336,10 @@ Specification and documentation repositories built on this framework.
 ### 📚 Hugging Face estate
 
 The same work is published on `huggingface.co` under the account
-[`wpwakanda`](https://huggingface.co/wpwakanda): 9 datasets and 4 Spaces, listed in one public
+[`wpwakanda`](https://huggingface.co/wpwakanda): 10 datasets and 6 estate Spaces, listed in one public
 [collection](https://huggingface.co/collections/wpwakanda/afolabi-unified-framework-papers-instruments-and-lineage-6b1aff67ff0d381d3f2c774b)
-of 13 items, read on 2026-12-12. Datasets are used rather than models because the material is documents,
+of 16 items read on 2026-12-12, which holds every dataset and every estate Space. The account carries one
+further Space outside this estate. Datasets are used rather than models because the material is documents,
 manifests and instrument definitions, and the Hub indexes a dataset's tabular files.
 
 - [`datasets/wpwakanda/aevov`](https://huggingface.co/datasets/wpwakanda/aevov): the framework card, carrying
@@ -348,10 +350,14 @@ manifests and instrument definitions, and the Hub indexes a dataset's tabular fi
   the RCB, APB and MTI prompt sets, the wave definitions and the run configurations.
 - [`datasets/wpwakanda/physics-of-intelligence`](https://huggingface.co/datasets/wpwakanda/physics-of-intelligence),
   [`datasets/wpwakanda/universal-brain-model`](https://huggingface.co/datasets/wpwakanda/universal-brain-model),
-  [`datasets/wpwakanda/QLBM`](https://huggingface.co/datasets/wpwakanda/QLBM): mirrors of the three document
-  repositories above. Each prepends Hub frontmatter to that repository's README and changes no other byte, so the
-  body begins at line 18, 16 and 17 respectively. `tail -n +18` on the physics-of-intelligence card, for example,
-  reproduces the raw README on this account byte for byte. All three reads equal on 2026-12-12.
+  [`datasets/wpwakanda/QLBM`](https://huggingface.co/datasets/wpwakanda/QLBM),
+  [`datasets/wpwakanda/philosophy-of-intelligence-papers`](https://huggingface.co/datasets/wpwakanda/philosophy-of-intelligence-papers):
+  mirrors of the four document repositories above. Each prepends Hub frontmatter to that repository's README and
+  changes no other byte, so the body begins at line 18, 16, 17 and 35 respectively. `tail -n +18` on the
+  physics-of-intelligence card, for example, reproduces the raw README on this account byte for byte. All four
+  reads equal on 2026-12-12. The philosophy mirror additionally carries the other eleven markdown sources at
+  their repository paths, the derivation figure, and `MIRROR.md`, which prints the byte count, word count and
+  SHA-256 of each file it holds.
 - [`datasets/wpwakanda/wakanda-tech-3.0`](https://huggingface.co/datasets/wpwakanda/wakanda-tech-3.0),
   [`-4.0`](https://huggingface.co/datasets/wpwakanda/wakanda-tech-4.0),
   [`-5.0`](https://huggingface.co/datasets/wpwakanda/wakanda-tech-5.0): the three generation cards, one per rung.
@@ -362,6 +368,12 @@ manifests and instrument definitions, and the Hub indexes a dataset's tabular fi
   *isomorphic*, and the artefacts a lattice-computing claim has to produce.
 - [`spaces/wpwakanda/yang-mills-priority`](https://huggingface.co/spaces/wpwakanda/yang-mills-priority): the
   Yang–Mills record, published as a conjecture with a dated chain and the open proof steps named.
+- [`spaces/wpwakanda/philosophy-of-intelligence`](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence):
+  the seven position papers and the four records rendered as twelve pages, each printing the SHA-256 of the source
+  it was built from, with the derivation figure and the fourteen clauses the build grades.
+- [`spaces/wpwakanda/lattice-cryptography`](https://huggingface.co/spaces/wpwakanda/lattice-cryptography): the
+  estate's lattice signature rule as a public record — the hybrid ML-DSA-65 and BIP-340 construction, its tests and
+  mutants, and its dates.
 - [`spaces/wpwakanda/aevov-site`](https://huggingface.co/spaces/wpwakanda/aevov-site): the estate overview, with
   the physics and universal-brain-model views reached by fragment.
 
