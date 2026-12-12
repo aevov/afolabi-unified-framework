@@ -332,6 +332,39 @@ Specification and documentation repositories built on this framework.
 - **[QLBM](https://github.com/aevov/QLBM)**: The qualified descriptor `Q-LBM` / `QLBM` for the quantum part of the substrate class, with its collision census and the pipeline it names.
 - **`aevov/lattice-computing-docs`**: The lattice computing substrate — the architecture of record, the native units, the instruction set, the hardware candidate analysis, and the device and data-centre notes. It answers HTTP 404 to an anonymous request as of 2026-12-11, so it is named here rather than linked.
 
+### 📚 Hugging Face estate
+
+The same work is published on `huggingface.co` under the account
+[`wpwakanda`](https://huggingface.co/wpwakanda): 9 datasets and 4 Spaces, listed in one public
+[collection](https://huggingface.co/collections/wpwakanda/afolabi-unified-framework-papers-instruments-and-lineage-6b1aff67ff0d381d3f2c774b)
+of 13 items, read on 2026-12-12. Datasets are used rather than models because the material is documents,
+manifests and instrument definitions, and the Hub indexes a dataset's tabular files.
+
+- [`datasets/wpwakanda/aevov`](https://huggingface.co/datasets/wpwakanda/aevov): the framework card, carrying
+  the lattice computing and lattice cryptography priority section and the Universal Lattice Brain section.
+- [`datasets/wpwakanda/aevov-papers`](https://huggingface.co/datasets/wpwakanda/aevov-papers): the 98-document
+  corpus with `manifest.csv`, which records a SHA-256 and a byte count for each row, plus the figures.
+- [`datasets/wpwakanda/neuronance-evaluation-instruments`](https://huggingface.co/datasets/wpwakanda/neuronance-evaluation-instruments):
+  the RCB, APB and MTI prompt sets, the wave definitions and the run configurations.
+- [`datasets/wpwakanda/physics-of-intelligence`](https://huggingface.co/datasets/wpwakanda/physics-of-intelligence),
+  [`datasets/wpwakanda/universal-brain-model`](https://huggingface.co/datasets/wpwakanda/universal-brain-model),
+  [`datasets/wpwakanda/QLBM`](https://huggingface.co/datasets/wpwakanda/QLBM): mirrors of the three document
+  repositories above. Each prepends Hub frontmatter to that repository's README and changes no other byte, so the
+  body begins at line 18, 16 and 17 respectively. `tail -n +18` on the physics-of-intelligence card, for example,
+  reproduces the raw README on this account byte for byte. All three reads equal on 2026-12-12.
+- [`datasets/wpwakanda/wakanda-tech-3.0`](https://huggingface.co/datasets/wpwakanda/wakanda-tech-3.0),
+  [`-4.0`](https://huggingface.co/datasets/wpwakanda/wakanda-tech-4.0),
+  [`-5.0`](https://huggingface.co/datasets/wpwakanda/wakanda-tech-5.0): the three generation cards, one per rung.
+- [`spaces/wpwakanda/auf-library`](https://huggingface.co/spaces/wpwakanda/auf-library): the corpus as a reading
+  site, with per-document digests and a search index over the extracted text.
+- [`spaces/wpwakanda/isomorphic-computing`](https://huggingface.co/spaces/wpwakanda/isomorphic-computing): two
+  reader cards stating the substrate-isomorphism condition, the conjunction of `D-1` and `D-2`, the three uses of
+  *isomorphic*, and the artefacts a lattice-computing claim has to produce.
+- [`spaces/wpwakanda/yang-mills-priority`](https://huggingface.co/spaces/wpwakanda/yang-mills-priority): the
+  Yang–Mills record, published as a conjecture with a dated chain and the open proof steps named.
+- [`spaces/wpwakanda/aevov-site`](https://huggingface.co/spaces/wpwakanda/aevov-site): the estate overview, with
+  the physics and universal-brain-model views reached by fragment.
+
 
 
 ## ⚡ The Post-Scarcity Paradigm (The Resonant Economy)
