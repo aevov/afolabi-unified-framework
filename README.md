@@ -326,6 +326,7 @@ Specification and documentation repositories built on this framework.
 - **[quantum-internet](https://github.com/aevov/quantum-internet)**: `DELINEATION.md`, the boundary between the quantum internet and the quantum web, and the version-locked June 2026 paper.
 - **[qns-specification](https://github.com/aevov/qns-specification)**: The native `.q` naming layer (PolyForm Noncommercial).
 - **[quantum-lattice-cryptography](https://github.com/aevov/quantum-lattice-cryptography)**: Hybrid post-quantum record signing, ML-DSA-65 bound to BIP-340.
+- **[aevcoin](https://github.com/aevov/aevcoin)**: The designated settlement credential for the coherence contribution this repository's economy section states — 21,000,000 AEV at 6 decimals, Proof-of-Coherence, with the emission derivation, one pinned commit, a SHA-256 per published file, and `check_repo.py`, which recomputes every figure and names the edit that breaks each cell. Its [SUPERSEDED.md](https://github.com/aevov/aevcoin/blob/b92659903ad45ac8970afb9da376ca416bd764c7/SUPERSEDED.md) lists [RESONANT_ECONOMY.md](./RESONANT_ECONOMY.md) lines 67–90 as one of the four dated identities, retains that document's economic model, and retires the spelling `AEVCoin` in favour of `AevCoin` from 2026-12-12.
 - **[auf-papers](https://github.com/aevov/auf-papers)**: The 2026-10-12 paper bundle, 58 rows in its manifest, chapters 49–52.
 - **[philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence)**: The seven position papers that the condition set in `physics-of-intelligence` formalises, with the lineage, attribution, prior-art and provenance records, and the gate clause that grades the direction of the derivation.
 - **[physics-of-intelligence](https://github.com/aevov/physics-of-intelligence)**: The condition set a system must satisfy to be called intelligent under this framework, with the dated delineation papers and the comparison ledger.
@@ -336,11 +337,11 @@ Specification and documentation repositories built on this framework.
 ### 📚 Hugging Face estate
 
 The same work is published on `huggingface.co` under the account
-[`wpwakanda`](https://huggingface.co/wpwakanda): 10 datasets and 6 estate Spaces, listed in one public
+[`wpwakanda`](https://huggingface.co/wpwakanda): 10 datasets and 13 Spaces, listed in one public
 [collection](https://huggingface.co/collections/wpwakanda/afolabi-unified-framework-papers-instruments-and-lineage-6b1aff67ff0d381d3f2c774b)
-of 16 items read on 2026-12-12, which holds every dataset and every estate Space. The account carries one
-further Space outside this estate. Datasets are used rather than models because the material is documents,
-manifests and instrument definitions, and the Hub indexes a dataset's tabular files.
+of 23 items read on 2026-12-13, which holds every dataset and every Space on the account. Datasets are used rather
+than models because the material is documents, manifests and instrument definitions, and the Hub indexes a dataset's
+tabular files.
 
 - [`datasets/wpwakanda/aevov`](https://huggingface.co/datasets/wpwakanda/aevov): the framework card, carrying
   the lattice computing and lattice cryptography priority section and the Universal Lattice Brain section.
@@ -376,6 +377,24 @@ manifests and instrument definitions, and the Hub indexes a dataset's tabular fi
   mutants, and its dates.
 - [`spaces/wpwakanda/aevov-site`](https://huggingface.co/spaces/wpwakanda/aevov-site): the estate overview, with
   the physics and universal-brain-model views reached by fragment.
+- [`spaces/wpwakanda/quantum-web`](https://huggingface.co/spaces/wpwakanda/quantum-web),
+  [`spaces/wpwakanda/quantum-internet`](https://huggingface.co/spaces/wpwakanda/quantum-internet),
+  [`spaces/wpwakanda/qns`](https://huggingface.co/spaces/wpwakanda/qns): the three layers of the network program
+  as reader sites — the Wave 5 application layer with the QNS, QDR and QDP formats, the physical-layer program
+  delineated from it, and the `.q` / `.quantum` naming layer with the signing rule it depends on.
+- [`spaces/wpwakanda/laws-of-sentience`](https://huggingface.co/spaces/wpwakanda/laws-of-sentience): six
+  governance sentences quoted from three published PDF copies pinned by SHA-256, with the differences between the
+  copies listed rather than reconciled.
+- [`spaces/wpwakanda/large-brain-model`](https://huggingface.co/spaces/wpwakanda/large-brain-model): the rung
+  placement that chapter 50 states, published as a record of its own, with the substrate class each name denotes
+  and a scan of every rung for signal-acquisition terms.
+- [`spaces/wpwakanda/quantum-typesafety`](https://huggingface.co/spaces/wpwakanda/quantum-typesafety): the
+  estate's substrate-level type-safety precondition, with the records that state it, each at its introducing
+  commit and file digest.
+- [`spaces/wpwakanda/aevcoin`](https://huggingface.co/spaces/wpwakanda/aevcoin): the settlement credential
+  rendered from the repository above — 13 designated properties, the emission schedule derived from the 6 constants
+  in `src/facts.json`, the framework and Bitcoin relation, the 4 superseded identities with their dated floors, and
+  the pinned commit with one command per published figure.
 
 
 
@@ -410,6 +429,17 @@ ReputationScore(t) = ∫ [𝕄_contribution × stability_factor] dt
 Those who consistently stabilize the mesh become **Anchor Nodes**. Those who destabilize become naturally decoupled—not punished, just unable to participate in high-coherence operations.
 
 > **Full details**: [RESONANT_ECONOMY.md](./RESONANT_ECONOMY.md)
+
+A settlement credential for that quantity is designated separately, at
+[aevov/aevcoin](https://github.com/aevov/aevcoin) and its Space
+[wpwakanda/aevcoin](https://huggingface.co/spaces/wpwakanda/aevcoin), on 2026-12-12. The two records divide the
+quantity rather than duplicating it: Coherence Reputation above is a property of the observer's phase-signature and
+is stated as non-transferable, while AEV settles contribution where a transfer is what the record has to carry.
+[RESONANT_ECONOMY.md](./RESONANT_ECONOMY.md) stays the governing economic model — its lines 67–90 are listed as one
+of the four dated identities in that repository's
+[SUPERSEDED.md](https://github.com/aevov/aevcoin/blob/b92659903ad45ac8970afb9da376ca416bd764c7/SUPERSEDED.md),
+retained rather than edited, with the spelling `AEVCoin` retired in favour of `AevCoin`. The designation reproduces
+no earning estimate from any earlier document.
 
 ### 🧬 Augmentative Biology & Robotics
 We are now exploring the frontier of **[Bio-Augmentation](./BIO_AUGMENTATION_SPECS.md)** and **[Resonant Robotics](./RESONANT_ROBOTICS.md)**.
