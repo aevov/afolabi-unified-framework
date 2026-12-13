@@ -328,6 +328,7 @@ Specification and documentation repositories built on this framework.
 - **[quantum-lattice-cryptography](https://github.com/aevov/quantum-lattice-cryptography)**: Hybrid post-quantum record signing, ML-DSA-65 bound to BIP-340.
 - **[aevcoin](https://github.com/aevov/aevcoin)**: The designated settlement credential for the coherence contribution this repository's economy section states — 21,000,000 AEV at 6 decimals, Proof-of-Coherence, with the emission derivation, one pinned commit, a SHA-256 per published file, and `check_repo.py`, which recomputes every figure and names the edit that breaks each cell. Its [SUPERSEDED.md](https://github.com/aevov/aevcoin/blob/b92659903ad45ac8970afb9da376ca416bd764c7/SUPERSEDED.md) lists [RESONANT_ECONOMY.md](./RESONANT_ECONOMY.md) lines 67–90 as one of the four dated identities, retains that document's economic model, and retires the spelling `AEVCoin` in favour of `AevCoin` from 2026-12-12.
 - **[auf-papers](https://github.com/aevov/auf-papers)**: The 2026-10-12 paper bundle, 58 rows in its manifest, chapters 49–52.
+- **[cultural-structural-resonance](https://github.com/aevov/cultural-structural-resonance)**: The designation of Cultural Structural Resonance and the `.aevGR` language-archive format, dated 2026-12-13 at version 1.0 — the eight sections with their field sets, the six comparison dimensions, the nine established ACL traditions, the five priority tiers, and a `STATUS.md` register that grades each claim as published, specified, implemented as data, or having no implementation path. The 2026 paper in `auf-papers` is the earlier public statement of the same subject, and that record's errata are dated against it.
 - **[philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence)**: The seven position papers that the condition set in `physics-of-intelligence` formalises, with the lineage, attribution, prior-art and provenance records, and the gate clause that grades the direction of the derivation.
 - **[physics-of-intelligence](https://github.com/aevov/physics-of-intelligence)**: The condition set a system must satisfy to be called intelligent under this framework, with the dated delineation papers and the comparison ledger.
 - **[universal-brain-model](https://github.com/aevov/universal-brain-model)**: The delineation of that name against the same condition set, graded on the published record of the system that carries it.
@@ -337,9 +338,10 @@ Specification and documentation repositories built on this framework.
 ### 📚 Hugging Face estate
 
 The same work is published on `huggingface.co` under the account
-[`wpwakanda`](https://huggingface.co/wpwakanda): 10 datasets and 13 Spaces, listed in one public
+[`wpwakanda`](https://huggingface.co/wpwakanda): 11 datasets and 13 Spaces, listed in one public
 [collection](https://huggingface.co/collections/wpwakanda/afolabi-unified-framework-papers-instruments-and-lineage-6b1aff67ff0d381d3f2c774b)
-of 23 items read on 2026-12-13, which holds every dataset and every Space on the account. Datasets are used rather
+of 24 items read on 2026-12-13, which holds every dataset on the account and the 13 Spaces that carry this
+record. Datasets are used rather
 than models because the material is documents, manifests and instrument definitions, and the Hub indexes a dataset's
 tabular files.
 
@@ -359,6 +361,14 @@ tabular files.
   reads equal on 2026-12-12. The philosophy mirror additionally carries the other eleven markdown sources at
   their repository paths, the derivation figure, and `MIRROR.md`, which prints the byte count, word count and
   SHA-256 of each file it holds.
+- [`datasets/wpwakanda/cultural-structural-resonance`](https://huggingface.co/datasets/wpwakanda/cultural-structural-resonance):
+  the mirror of `cultural-structural-resonance` above, carrying eight of its nine tracked files at their repository
+  paths. It prepends 28 lines of Hub frontmatter to that repository's README and changes no other byte, so the card
+  body begins at line 29, and its `MIRROR.md` prints the byte count, word count and SHA-256 of every file served
+  beside a parity table against `git show HEAD:<path>` at commit `b7e3680`. The checker is the file not carried:
+  its lines hold the estate's private-name inventory as the literal strings it greps, so copying it to a second
+  host would publish the list that file exists to protect, and the dataset card routes it by branch on GitHub
+  instead.
 - [`datasets/wpwakanda/wakanda-tech-3.0`](https://huggingface.co/datasets/wpwakanda/wakanda-tech-3.0),
   [`-4.0`](https://huggingface.co/datasets/wpwakanda/wakanda-tech-4.0),
   [`-5.0`](https://huggingface.co/datasets/wpwakanda/wakanda-tech-5.0): the three generation cards, one per rung.
