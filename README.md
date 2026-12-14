@@ -363,9 +363,9 @@ tabular files.
   SHA-256 of each file it holds.
 - [`datasets/wpwakanda/cultural-structural-resonance`](https://huggingface.co/datasets/wpwakanda/cultural-structural-resonance):
   the mirror of `cultural-structural-resonance` above, carrying eight of its nine tracked files at their repository
-  paths. It prepends 28 lines of Hub frontmatter to that repository's README and changes no other byte, so the card
-  body begins at line 29, and its `MIRROR.md` prints the byte count, word count and SHA-256 of every file served
-  beside a parity table against `git show HEAD:<path>` at commit `b7e3680`. The checker is the file not carried:
+  paths. It prepends 31 lines of Hub frontmatter to that repository's README and changes no other byte, so the card
+  body begins at line 32, and its `MIRROR.md` prints the byte count, word count and SHA-256 of every file served
+  beside a parity table against `git show HEAD:<path>` at commit `34b06bf`. The checker is the file not carried:
   its lines hold the estate's private-name inventory as the literal strings it greps, so copying it to a second
   host would publish the list that file exists to protect, and the dataset card routes it by branch on GitHub
   instead.
