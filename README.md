@@ -355,12 +355,19 @@ tabular files.
   [`datasets/wpwakanda/universal-brain-model`](https://huggingface.co/datasets/wpwakanda/universal-brain-model),
   [`datasets/wpwakanda/QLBM`](https://huggingface.co/datasets/wpwakanda/QLBM),
   [`datasets/wpwakanda/philosophy-of-intelligence-papers`](https://huggingface.co/datasets/wpwakanda/philosophy-of-intelligence-papers):
-  mirrors of the four document repositories above. Each prepends Hub frontmatter to that repository's README and
-  changes no other byte, so the body begins at line 18, 16, 17 and 35 respectively. `tail -n +18` on the
-  physics-of-intelligence card, for example, reproduces the raw README on this account byte for byte. All four
-  reads equal on 2026-12-12. The philosophy mirror additionally carries the other eleven markdown sources at
-  their repository paths, the derivation figure, and `MIRROR.md`, which prints the byte count, word count and
-  SHA-256 of each file it holds.
+  mirrors of the four document repositories above, Hub frontmatter over that repository's README, and on three of
+  them nothing else. Read from the served bytes on 2026-12-14, the physics-of-intelligence, universal-brain-model
+  and QLBM cards carry frontmatter blocks of 20, 18 and 19 lines, so their bodies begin at line 21, 19 and 20, and
+  each body is byte-equal to that repository's `README.md` at one commit: `23da059`, `17a0253` and `acd77cc`, each
+  dated 2026-12-14. `tail -n +21` on the physics-of-intelligence card reproduces `README.md` at `23da059` byte for
+  byte, and the same holds at line 19 and at line 20 for the other two. Each of those repositories has newer
+  `README.md` commits than the one its mirror serves (3, 1 and 1 at that read), so a mirror is a dated snapshot and
+  current text is read from the repository. The fourth card is not a plain prepend: the
+  philosophy-of-intelligence-papers frontmatter block is 37 lines and its body begins at line 38, but that body is
+  not its repository README, because the Open SI paragraph sits on the card as a section of its own and the
+  repository's estate-list bullet is not carried there. The philosophy mirror additionally carries the other eleven
+  markdown sources at their repository paths, the derivation figure, and `MIRROR.md`, which prints the byte count,
+  word count and SHA-256 of each file it holds.
 - [`datasets/wpwakanda/cultural-structural-resonance`](https://huggingface.co/datasets/wpwakanda/cultural-structural-resonance):
   the mirror of `cultural-structural-resonance` above, carrying eight of its nine tracked files at their repository
   paths. It prepends 31 lines of Hub frontmatter to that repository's README and changes no other byte, so the card
