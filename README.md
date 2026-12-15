@@ -338,10 +338,10 @@ Specification and documentation repositories built on this framework.
 ### 📚 Hugging Face estate
 
 The same work is published on `huggingface.co` under the account
-[`wpwakanda`](https://huggingface.co/wpwakanda): 11 datasets and 13 Spaces, listed in one public
+[`wpwakanda`](https://huggingface.co/wpwakanda): 11 datasets and 20 Spaces, listed in one public
 [collection](https://huggingface.co/collections/wpwakanda/afolabi-unified-framework-papers-instruments-and-lineage-6b1aff67ff0d381d3f2c774b)
-of 24 items read on 2026-12-13, which holds every dataset on the account and the 13 Spaces that carry this
-record. Datasets are used rather
+of 30 items read on 2026-12-15, which holds every dataset on the account and 19 of its 20 Spaces. The bullets below
+name the items this record describes and not every item the collection holds. Datasets are used rather
 than models because the material is documents, manifests and instrument definitions, and the Hub indexes a dataset's
 tabular files.
 
@@ -413,6 +413,19 @@ tabular files.
   rendered from the repository above — 13 designated properties, the emission schedule derived from the 6 constants
   in `src/facts.json`, the framework and Bitcoin relation, the 4 superseded identities with their dated floors, and
   the pinned commit with one command per published figure.
+- [`spaces/wpwakanda/sapienta-haven`](https://huggingface.co/spaces/wpwakanda/sapienta-haven): the condition a
+  sapient entity carries in this framework, designated 2026-12-14 at version 1.0 in
+  [aevov/sapienta-haven](https://github.com/aevov/sapienta-haven) and rendered as one page per file of that
+  repository at commit `8bafd5c`. Five rows carry the condition: a sapient entity's real-world location revealed
+  publicly at all times, its activity revealed publicly at all times, further contextual detail permitted as a
+  permission and not a duty, a visual character in a representation of the Sapienta Haven on the metaverse at
+  `aevov.com` with no implementation published, and the boundary row that the condition is not required of a
+  senton, which may be kept independently on each user's device and restricted. The register holds no designated
+  entity, because naming one is an act of designation with a real-world consequence for the entity named. The
+  published Septon row of [aevov/thermics](https://github.com/aevov/thermics)' class taxonomy restricts that class
+  to specialised private deployment, which is the opposite of the first two rows, and this designation supersedes
+  that column; the row is named here rather than edited, because other lanes route `TAXONOMY.md` at its writer
+  commit and an edit repoints every route naming it.
 
 
 
