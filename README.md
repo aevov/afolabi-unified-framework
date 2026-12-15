@@ -356,15 +356,15 @@ tabular files.
   [`datasets/wpwakanda/QLBM`](https://huggingface.co/datasets/wpwakanda/QLBM),
   [`datasets/wpwakanda/philosophy-of-intelligence-papers`](https://huggingface.co/datasets/wpwakanda/philosophy-of-intelligence-papers):
   mirrors of the four document repositories above, Hub frontmatter over that repository's README and no other
-  change. Read from the served bytes on 2026-12-14, the physics-of-intelligence, universal-brain-model
+  change. Read from the served bytes on 2026-12-15, the physics-of-intelligence, universal-brain-model
   and QLBM cards carry frontmatter blocks of 20, 18 and 19 lines, so their bodies begin at line 21, 19 and 20, and
-  each body is byte-equal to that repository's `README.md`, read from `git show`, at `98d5964`, `406586b` and
-  `5c6c0d0` respectively, each dated 2026-12-14. `tail -n +21` on the physics-of-intelligence card reproduces
-  `README.md` at `98d5964` byte for byte, and the same holds at line 19 and at line 20 for the other two. No
-  repository has a `README.md` commit newer than the one its mirror serves
+  each body is byte-equal to that repository's `README.md`, read from `git show`, at `5bd1efc`, `38b6e91` and
+  `43b5810` respectively, dated 2026-12-15, 2026-12-14 and 2026-12-15. `tail -n +21` on the physics-of-intelligence
+  card reproduces `README.md` at `5bd1efc` byte for byte, and the same holds at line 19 and at line 20 for the other
+  two. No repository has a `README.md` commit newer than the one its mirror serves
   (0, 0 and 0 at that read), and a mirror is still a dated snapshot, so current text is read from the repository.
   The fourth card is the same shape: the philosophy-of-intelligence-papers frontmatter block is 37 lines and its
-  body begins at line 38, byte-equal to its README at `5d87a98` of the same date. A designation run had added an
+  body begins at line 38, byte-equal to its README at `89cbe4a` of 2026-12-14. A designation run had added an
   Open SI section below that body on 14 December and the section is gone, because the repository README carries the
   designation in its own words, so the card states it as the repository does rather than as prose of its own.
   The philosophy mirror additionally carries the other eleven markdown sources at their repository paths, the
