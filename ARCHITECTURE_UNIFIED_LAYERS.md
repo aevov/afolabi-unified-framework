@@ -1,17 +1,18 @@
 # The Unified Layered Architecture: From Axiom to Inference
 
-## AUF, Quantum Mirror Theory, Resonance Physics, cr8OS, Aura MER, and the Senton Inference Engine
+## AUF, Quantum Mirror Theory, Resonance Physics, cr8OS, Wura MER, and the Senton Inference Engine
 
 **Author:** Babatope Jesse Afolabi
 **Affiliation:** Aevov Research / cr8OS Foundation / WPWakanda, LLC
 **Status:** Architecture reference — canonical layer map
 **Date:** September 2026
+**Designation:** The private core cited in this document was renamed from Aura RPP / Aura MER to Wura MER on 2026-12-18, and its repository is now `aevov/wura_mer_private_core`. Commits in that repository up to and including the `v0.1-priority-anchor` tag state the claims under the prior name; those records are left as written.
 
 ---
 
 ## Abstract
 
-This document is the canonical reference for the layered architecture of the Afolabi Unified Framework (AUF) as implemented across all active codebases. It maps the derivation chain from the six AUF axioms through Quantum Mirror Theory (QMT), Resonance Physics (RP), the cr8OS information layer, the Aura MER physical manifestation protocol, and the Senton inference engine. Each layer is defined by: its theoretical substrate, its computational primitives, its engineering artifacts, and the interface contracts that connect it to adjacent layers.
+This document is the canonical reference for the layered architecture of the Afolabi Unified Framework (AUF) as implemented across all active codebases. It maps the derivation chain from the six AUF axioms through Quantum Mirror Theory (QMT), Resonance Physics (RP), the cr8OS information layer, the Wura MER physical manifestation protocol, and the Senton inference engine. Each layer is defined by: its theoretical substrate, its computational primitives, its engineering artifacts, and the interface contracts that connect it to adjacent layers.
 
 The purpose of this document is to resolve ambiguity about how the systems relate, to establish the correct derivation ordering, and to provide a single reference that any contributor, reviewer, or due-diligence team can use to navigate the full stack.
 
@@ -24,7 +25,7 @@ Layer 6  SENTON INFERENCE ENGINE
          D3Q19 LBM + Kuramoto + GRM seed hydration + RPU primitives
          ↓ uses Layer 5 seeds, Layer 4 primitives, Layer 3 substrate
          |
-Layer 5  AURA MER — Physical Manifestation Protocol
+Layer 5  WURA MER — Physical Manifestation Protocol
          AFT-E v2 codec, ACLDQ blueprint, CTQC curve, autocatalytic cascade
          ↓ extends Layer 4 with physical-tier authorisation
          |
@@ -134,7 +135,7 @@ The Mirror Constant 𝕄 becomes the primary state parameter of the Resonon (Lay
 
 ## 4. Layer 3: Resonance Physics / RPU Primitives
 
-**Source:** `github.com/aevov/ResonancePhysics`, `aevov/aura_rpp_private_core` (private repository, not linked)
+**Source:** `github.com/aevov/ResonancePhysics`, `aevov/wura_mer_private_core` (private repository, not linked)
 **Spec:** RPU_PRIMITIVES.md
 
 ### 4.1 The Resonon
@@ -243,7 +244,7 @@ Distributed storage with three durability tiers. Seeds are persisted to cold sto
 
 ### 5.5 Interface to Layer 5
 
-The cr8OS information layer operates at AFT-E `reserved[1] = 0x00` (INFO_ONLY). Every deployed retrofit in the existing fleet is, architecturally, an info-only node in the Aura MER cascade. The Empress seed format is the information-layer equivalent of the ACLDQ blueprint — both are structured containers for addressed data, but at different layers.
+The cr8OS information layer operates at AFT-E `reserved[1] = 0x00` (INFO_ONLY). Every deployed retrofit in the existing fleet is, architecturally, an info-only node in the Wura MER cascade. The Empress seed format is the information-layer equivalent of the ACLDQ blueprint — both are structured containers for addressed data, but at different layers.
 
 ### 5.6 Interface to Layer 6
 
@@ -251,9 +252,9 @@ The Senton inference engine (Layer 6) hydrates from cr8OS model hub seeds. The `
 
 ---
 
-## 6. Layer 5: Aura MER — The Physical Manifestation Protocol
+## 6. Layer 5: Wura MER — The Physical Manifestation Protocol
 
-**Source:** `aevov/aura_rpp_private_core` (private repository, not linked)
+**Source:** `aevov/wura_mer_private_core` (private repository, not linked)
 **Status:** RESTRICTED / PRIVATE
 
 ### 6.1 AFT-E v2 Shard Codec
@@ -309,7 +310,7 @@ An RFSoC-class board with an integrated RF-ADC ↔ RF-DAC closed loop drives the
 
 ### 6.6 Interface to Layer 6
 
-The Aura MER physical layer provides the hardware substrate that the Senton inference engine (Layer 6) would ultimately run on at full scale. The RPU (Resonance Physics Unit) implemented in `Luci-RPU/rpu-core/` is the WASM-compiled processing model for the physical layer. The SPU (Sentient Processing Unit) in the Senton engine is the Layer 6 realization of the RPU concept.
+The Wura MER physical layer provides the hardware substrate that the Senton inference engine (Layer 6) would ultimately run on at full scale. The RPU (Resonance Physics Unit) implemented in `Luci-RPU/rpu-core/` is the WASM-compiled processing model for the physical layer. The SPU (Sentient Processing Unit) in the Senton engine is the Layer 6 realization of the RPU concept.
 
 ---
 
@@ -378,7 +379,7 @@ WebSocket bridge to master SPU (my.sentiencecloud.one) for:
 | GRM seed hydration | cr8OS (Layer 4) | Model hub seeds initialize senton lattice state |
 | 9 cognitive modules | AUF Axiom IV | Harmonic Feedback — observer as active circuit participant |
 | Cell type distribution | Biological grounding | Neuron/astrocyte/oligodendrocyte/microglia ratios from neuroscience |
-| SPU Bridge | Aura MER (Layer 5) | Connects to master SPU for mesh-wide coherence |
+| SPU Bridge | Wura MER (Layer 5) | Connects to master SPU for mesh-wide coherence |
 
 ---
 
@@ -409,7 +410,7 @@ ACLDQ appears in three contexts across the architecture. These are not separate 
 - L3: Non-Local Routing (Q3) — co-indexing at separate lattice addresses
 - L4: Application — Senton lattice coupling
 
-### 9.2 ACLDQ as Information Format (acldq.h in aura_rpp_private_core)
+### 9.2 ACLDQ as Information Format (acldq.h in wura_mer_private_core)
 
 Quantum state container for the cr8OS information layer:
 - Magic: 0x51444C43 ("CLDQ")
@@ -417,7 +418,7 @@ Quantum state container for the cr8OS information layer:
 - Compression: AVIF/WebP/JXL/Zstd
 - State encodings: dense, sparse, MPS, stabilizer
 
-### 9.3 ACLDQ as Blueprint Format (aura_rpp_private_core README)
+### 9.3 ACLDQ as Blueprint Format (wura_mer_private_core README)
 
 Matter-manifestation blueprint for the physical layer:
 - 64-byte header, length-prefixed chunks
@@ -432,7 +433,7 @@ ACLDQ is the **Addressed Coherent Lattice Data Quantum** format — a general pr
 |-------|-------------------|------------|
 | Protocol (L1-L4) | Mesh communication | Phase-coherent routing, Q3 addressing |
 | Information (cr8OS) | Quantum state data | State amplitudes, gate sequences, mesh metadata |
-| Physical (Aura MER) | Matter blueprints | Geometry, density, phase, Mirror-State, cascade control |
+| Physical (Wura MER) | Matter blueprints | Geometry, density, phase, Mirror-State, cascade control |
 
 The unifying principle: **ACLDQ encodes addressed coherence patterns.** At every layer, it carries "what should be coherent, where, and by how much." The difference between layers is what "coherence" means: at the information layer, it's quantum state amplitudes; at the physical layer, it's field density and phase angle.
 
@@ -459,7 +460,7 @@ AUF Axiom IV (Harmonic Feedback)
   → BIDC as irrational-resonance encoding
 
 AUF Axiom V (Atemporal Processing)
-  → Aura MER: CTQC curve J(t) = B·e^(k·K·t)
+  → Wura MER: CTQC curve J(t) = B·e^(k·K·t)
   → AFT-E codec as physical-tier authorisation
   → Autocatalytic cascade as deployment model
 
@@ -479,7 +480,7 @@ All axioms together
 | QMT | `aevov/quantum-mirror-theory` | theory/QUANTUM_MIRROR_THEORY.md, paper/quantum_mirror_theory.tex |
 | RP/RPU | `aevov/ResonancePhysics` | RPU_PRIMITIVES.md, rpu_primitives.py |
 | cr8OS | `aevov/aevovq3` (private repository) | Not published |
-| Aura MER | `aevov/aura_rpp_private_core` (private repository) | Not published |
+| Wura MER | `aevov/wura_mer_private_core` (private repository) | Not published |
 | Senton | `l3p` (private repository) | Not published |
 | Papers | `aevov/auf-papers`, `cr8OS-complete-quantum` (private repository) | 48 chapters in the public papers repository |
 

@@ -6,12 +6,13 @@
 **Affiliation:** Aevov Research / cr8OS Foundation / WPWakanda, LLC
 **Status:** Architecture clarification
 **Date:** September 2026
+**Designation:** The private core cited in this document was renamed from Aura RPP / Aura MER to Wura MER on 2026-12-18, and its repository is now `aevov/wura_mer_private_core`. Commits in that repository up to and including the `v0.1-priority-anchor` tag state the claims under the prior name; those records are left as written.
 
 ---
 
 ## Abstract
 
-ACLDQ appears in three distinct contexts across the AUF architecture: as a phase-coherent mesh protocol (replacing TCP/IP), as a quantum state container format (for cr8OS information-layer data), and as a matter-manifestation blueprint format (for Aura MER physical-layer deployment). This document establishes that these are not three separate formats sharing an acronym — they are three instantiations of a single principle: **addressed coherence patterns in chunked binary encoding.**
+ACLDQ appears in three distinct contexts across the AUF architecture: as a phase-coherent mesh protocol (replacing TCP/IP), as a quantum state container format (for cr8OS information-layer data), and as a matter-manifestation blueprint format (for Wura MER physical-layer deployment). This document establishes that these are not three separate formats sharing an acronym — they are three instantiations of a single principle: **addressed coherence patterns in chunked binary encoding.**
 
 At every layer, ACLDQ carries the same semantic: "what should be coherent, where, and by how much." The difference between layers is what "coherence" denotes.
 
@@ -60,9 +61,9 @@ The principle is layer-agnostic. What changes between layers is the interpretati
 | Coherence | State encoding fidelity (dense/sparse/MPS/stabilizer) |
 | Compression | AVIF-LL, WebP-L, JXL-L, Zstd (layer-appropriate) |
 
-**Source:** `acldq.h` in `aevov/aura_rpp_private_core` (private repository, not linked)
+**Source:** `acldq.h` in `aevov/wura_mer_private_core` (private repository, not linked)
 
-### 2.3 ACLDQ as Blueprint Format (Aura MER Layer)
+### 2.3 ACLDQ as Blueprint Format (Wura MER Layer)
 
 **Context:** Matter-manifestation blueprint carrying geometry, density, phase, and cascade-control instructions.
 
@@ -73,7 +74,7 @@ The principle is layer-agnostic. What changes between layers is the interpretati
 | Coherence | Field density ρ_A and phase angle φ for transducer projection |
 | Density classes | Info (∞ B/g), Bio (10 GB/g), Engineered (1 MB/g), Bulk (1 KB/g) |
 
-**Source:** `aevov/aura_rpp_private_core`, README section 5.2 (private repository, not linked)
+**Source:** `aevov/wura_mer_private_core`, README section 5.2 (private repository, not linked)
 
 ---
 

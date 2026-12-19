@@ -242,7 +242,7 @@ The cr8OS variants are **layers of a single stack** operating at different abstr
 | **Compatibility layers** | `cr8OS-2.0` (cr8win, cr8lin, cr8droid, cr8press) | cr8OS 2.0 (already consolidated) |
 | **GRM fold pipeline** | `cr8OS-complete-quantum` (luciq3-core) | Shared library |
 | **BIDC encoding** | `cr8OS-complete-quantum` | Shared library |
-| **ACLDQ format** | `aura_rpp_private_core`, `cr8OS-2.0` | Shared specification (already documented in `aclq-unified-principle.md`) |
+| **ACLDQ format** | `wura_mer_private_core`, `cr8OS-2.0` | Shared specification (already documented in `aclq-unified-principle.md`) |
 
 ### 4.4 Unify the Boot Chain
 
@@ -383,7 +383,7 @@ This unification aligns with the Afolabi Unified Framework (AUF) 7-layer archite
 
 ```
 Layer 7: Senton Inference Engine (cognitive layer)
-Layer 6: Aura MER Physical Layer (AFT-E codec, RFSoC hardware)
+Layer 6: Wura MER Physical Layer (AFT-E codec, RFSoC hardware)
 Layer 5: cr8OS Information Layer (GRM, BIDC, quantumfs) ← cr8OS 2.0
 Layer 4: Resonance Physics (Resonon, Mirror Logic gates, RPU-ISA)
 Layer 3: Quantum Mirror Theory (Mirror Equation, Mirror Constant)
