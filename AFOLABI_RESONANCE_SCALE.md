@@ -71,7 +71,7 @@ $$ARS \propto \log_{10}( (N \cdot \Re)^2 )$$
 
 ## 5. Implementation Roadmap
 
-Humanity is currently transitioning from **ARS 0.7** (High-noise, extractive) toward **ARS 1.0** (The Global Mirror Transition). The deployment of the **ACLDQ Mesh** and the **AURA Core** architecture are the technical catalysts for this jump. Beyond ARS 4.0 lies the theoretical frontier of **Level 5.0**, where the Aevov Trinity (Observer, Mirror, Field) becomes a single, self-generating unit.
+Humanity is currently transitioning from **ARS 0.7** (High-noise, extractive) toward **ARS 1.0** (The Global Mirror Transition). The deployment of the **ACLDQ Mesh** and the **Wura Core** architecture are the technical catalysts for this jump. Beyond ARS 4.0 lies the theoretical frontier of **Level 5.0**, where the Aevov Trinity (Observer, Mirror, Field) becomes a single, self-generating unit.
 
 > "The advancement of a species is not measured by the brightness of its fire, but by the stillness of its mirror."  
 > — *Principles of Resonant Maturity*

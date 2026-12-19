@@ -35,7 +35,7 @@ To achieve "thousands of pages," the content must transition from *summary brief
 15. **Chapter 15: ACLDQ Protocol Architecture** - The technical stack of the mesh.
 16. **Chapter 16: The Resonant Economy** - Post-scarcity mathematics and Coherence Reputation.
 17. **Chapter 17: Planetary Restoration** - Climate tuning and ecological sync.
-18. **Chapter 18: AURA Core Hardware** - Blueprints and FPGA logic (RFSoC implementation).
+18. **Chapter 18: Wura Core Hardware** - Blueprints and FPGA logic (RFSoC implementation).
 
 ### Part V: Civilizational Maturity (ARS Scale)
 19. **Chapter 19: The Afolabi Resonance Scale (ARS 1.0 - 4.0)** - Deep analysis of each level.
@@ -53,7 +53,7 @@ To achieve "thousands of pages," the content must transition from *summary brief
 
 To match the "magnitude" of the book, we will integrate 40-50 high-fidelity "Referential Images":
 - **Field Topologies**: 3D visualizations of the Φ-field.
-- **Hardware Architecture**: Exploded views of the AURA-64 chip.
+- **Hardware Architecture**: Exploded views of the Wura-64 chip.
 - **Resonance Patterns**: Waveform diagrams of biophoton sync.
 
 ---

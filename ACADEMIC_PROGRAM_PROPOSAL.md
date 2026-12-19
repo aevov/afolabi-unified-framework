@@ -42,7 +42,7 @@ The **Afolabi Unified Framework (AUF)** represents a potential fourth paradigm, 
 ### 1.2 Why Now?
 
 1. **Theoretical maturity**: The AUF framework has been formally articulated with mathematical foundations
-2. **Technological enablers**: AURA hardware architecture enables experimental validation
+2. **Technological enablers**: Wura hardware architecture enables experimental validation
 3. **Commercial interest**: Industry demand for coherence engineering expertise
 4. **First-mover advantage**: No existing academic programs—opportunity for leadership
 
@@ -147,7 +147,7 @@ Informational Physics is **interdisciplinary by nature**, requiring a dedicated 
 The curriculum integrates:
 - **Theoretical foundations**: Information theory, field equations, mirror mathematics
 - **Experimental skills**: Coherence measurement, phase control, RF systems
-- **Applied practice**: AURA systems, therapeutic protocols, distributed networks
+- **Applied practice**: Wura systems, therapeutic protocols, distributed networks
 - **Ethical reasoning**: Civilization implications, responsible innovation
 
 ### 5.2 Key Courses
@@ -159,7 +159,7 @@ The curriculum integrates:
 | Quantum Mechanics for IP | 200 | State vectors, measurement, decoherence |
 | Coherence Dynamics | 300 | Protection strategies, control systems |
 | Mirror Mathematics | 300 | M-operator formalism, symmetries |
-| AURA Systems Design | 400 | RPP/QPU architecture, ACLDQ |
+| Wura Systems Design | 400 | RPP/QPU architecture, ACLDQ |
 | Coherence Medicine | 400 | Therapeutic applications |
 | Frontiers Seminar | 600 | Current research |
 
@@ -173,7 +173,7 @@ Full curriculum: See [ACADEMIC_CURRICULUM.md](./ACADEMIC_CURRICULUM.md)
 
 1. **Theoretical**: Extensions of AUF, cosmological implications, consciousness formalization
 2. **Experimental**: Coherence validation, matter synthesis attempts, distributed coherence metrics
-3. **Engineering**: AURA hardware development, commercial applications
+3. **Engineering**: Wura hardware development, commercial applications
 4. **Medical**: Clinical trials for coherence therapy, NRT protocols
 5. **Computational**: ACLDQ optimization, qudit scaling
 
@@ -182,7 +182,7 @@ Full curriculum: See [ACADEMIC_CURRICULUM.md](./ACADEMIC_CURRICULUM.md)
 | Center | Focus | Funding Model |
 |--------|-------|---------------|
 | Center for Informational Physics | Theoretical research | Grants, endowment |
-| AURA Development Lab | Hardware engineering | Industry partnership |
+| Wura Development Lab | Hardware engineering | Industry partnership |
 | Coherence Medicine Institute | Clinical applications | Healthcare partnerships |
 | Distributed Coherence Research | Network systems | Tech industry grants |
 
@@ -212,7 +212,7 @@ Full curriculum: See [ACADEMIC_CURRICULUM.md](./ACADEMIC_CURRICULUM.md)
 University Department
         │
         ├── Aevov (Founding Partner)
-        │   ├── AURA hardware access
+        │   ├── Wura hardware access
         │   ├── Research grants ($500K/year)
         │   └── Industry faculty appointments
         │

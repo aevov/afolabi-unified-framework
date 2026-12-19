@@ -52,7 +52,7 @@
 | **RE 301**: RF Systems Design | 4 | DAC/ADC, signal generation, RFSoC |
 | **RE 302**: Coherence Control Systems | 3 | Feedback loops, phase-locking hardware |
 | **RE 303**: ACLDQ Protocol | 3 | Container format, execution modes |
-| **RE 304**: AURA Architecture | 3 | RPP/QPU systems, unified processing |
+| **RE 304**: Wura Architecture | 3 | RPP/QPU systems, unified processing |
 
 #### Track C: Coherence Medicine
 | Course | Credits | Description |
@@ -87,7 +87,7 @@
 | RE 501: Advanced Coherence Systems | 3 |
 | RE 502: Quantum-Resonant Hardware | 3 |
 | RE 503: Pattern Synthesis Theory | 3 |
-| RE 504: AURA Systems Laboratory | 3 |
+| RE 504: Wura Systems Laboratory | 3 |
 | RE 505: Distributed Coherence Networks | 3 |
 | RE 506: Research Seminar | 3 |
 
@@ -142,7 +142,7 @@
 - **CS 603**: Cryogenic systems (optional), high-coherence optical tables
 
 ### Research Facilities
-- AURA development cluster
+- Wura development cluster
 - Distributed coherence testbed
 - Biological coherence measurement suite
 - High-performance computing cluster

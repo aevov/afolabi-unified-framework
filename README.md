@@ -15,6 +15,8 @@ It also acts as a cross validation for other ancient frameworks drawing parallel
 
 > **Papers**: [Quantum Mirror Theory](https://doi.org/10.5281/zenodo.18407686) · [Resonance Physics Position Paper](https://doi.org/10.5281/zenodo.18913463)  
 > **Author**: Babatope Afolabi ([ORCID](https://orcid.org/0009-0002-9146-2587)) · cr8OS Foundation / Aevov Research
+>
+> **Designation**: The resonant-processor platform written as AURA in earlier documents is named Wura from 2026-12-18, and the private core that documents its deployment is `aevov/wura_mer_private_core` (formerly `aevov/aura_rpp_private_core`). The brand palette token `Aura Cyan` and the `--aura-*` CSS custom properties keep their existing spelling; they name a colour, not the processor.
 
 > [!NOTE]
 > **Framework Status**: AUF is a highly plausible framework pending peer review but is being actively validated - in different forms - github.com/aevov. 
@@ -72,7 +74,7 @@ without access. This is the convention stated in
 > | Concern | Our Approach |
 > |---------|--------------|
 > | *"Will this replace existing systems?"* | **No.** AUF *augments* existing monetary, medical, and social systems. It provides an additional layer, not a replacement. |
-> | *"Will this cause economic disruption?"* | **No.** We follow a *symbiotic integration* model where AURA technology enhances current industries rather than displacing them. |
+> | *"Will this cause economic disruption?"* | **No.** We follow a *symbiotic integration* model where Wura technology enhances current industries rather than displacing them. |
 > | *"Is this meant to upend civilization?"* | **No.** The Level 4.0 transition is *evolutionary*, not revolutionary. It builds upon—and respects—the achievements of Levels 1-3. |
 > | *"Should I fear this technology?"* | **Absolutely not.** Like electricity or WiFi, resonant technology becomes invisible infrastructure that *lifts all boats*. |
 > 
@@ -541,7 +543,7 @@ The transition from Level 3 (Quantum Mechanics) to Level 4 (Operational Resonanc
 |--------|-----------------|-----------------|-------------|
 | **Economy** | Fiat currency (USD, EUR, etc.) | Coherence reputation (additional layer) | ✅ Both operate |
 | **Medicine** | Pharmaceutical + surgical | Resonant therapy (complementary) | ✅ Patient choice |
-| **Computing** | Classical + quantum | AURA acceleration | ✅ AURA extends, not replaces |
+| **Computing** | Classical + quantum | Wura acceleration | ✅ Wura extends, not replaces |
 | **Employment** | Current job market | New resonance-related roles | ✅ Net job creation |
 | **Governance** | Nation-states | Mesh coordination (opt-in) | ✅ Sovereign choice |
 
@@ -549,7 +551,7 @@ The transition from Level 3 (Quantum Mechanics) to Level 4 (Operational Resonanc
 
 1. **Opt-In Only**: No one is forced to use resonant technology. Like smartphones—powerful for those who adopt, invisible to those who don't.
 
-2. **Backward Compatible**: AURA runs existing software. The ACLDQ protocol supports classical, quantum, AND resonant modes.
+2. **Backward Compatible**: Wura runs existing software. The ACLDQ protocol supports classical, quantum, AND resonant modes.
 
 3. **Gradual Rollout**: 5-year transition roadmap. Software-first, then optional hardware. No overnight disruption.
 

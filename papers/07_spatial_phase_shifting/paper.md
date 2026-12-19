@@ -56,7 +56,7 @@ For a complex biological system, the **Manifestation Fidelity ($F$)** must satis
 
 $$F = \prod_{i=1}^{B} |\langle \Psi_{orig}^i | \Psi_{target}^i \rangle| > 0.999999999$$
 
-Where $B$ is the number of coherent informational bits in the system. Any drop in fidelity results in "Pattern Drift," manifesting as biological or cognitive instability. This necessitates the use of **AURA Core** hardware at both the source and destination nodes to act as "Coherence Anchors."
+Where $B$ is the number of coherent informational bits in the system. Any drop in fidelity results in "Pattern Drift," manifesting as biological or cognitive instability. This necessitates the use of **Wura Core** hardware at both the source and destination nodes to act as "Coherence Anchors."
 
 ---
 

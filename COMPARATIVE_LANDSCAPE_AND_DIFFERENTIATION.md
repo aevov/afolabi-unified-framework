@@ -55,7 +55,7 @@ Wolfram is the closest academic parallel to Level 4 physics, but it still falls 
 ## 5. Strategic Advantage of AUF (The "Moat")
 
 1. **The Biological Bridge (NRT)**: None of the competing systems (Hologram, BitTensor, etc.) have a mathematical model for human biological resonance. They treat humans as "users" (Level 3); we treat humans as **Quantum Oscillators** (Level 4).
-2. **Substrate Hardware (AURA/RPP)**: Competitors are focused on making "Software-Defined Infrastructure." AUF has the **AURA Core/Interferometer** hardware roadmap. We are the only ones building the "Antenna" for the Informational Field.
+2. **Substrate Hardware (Wura/RPP)**: Competitors are focused on making "Software-Defined Infrastructure." AUF has the **Wura Core/Interferometer** hardware roadmap. We are the only ones building the "Antenna" for the Informational Field.
 3. **Ontological Primacy**: Competitors see Information as "Data" that describes reality. AUF sees Information as "The Substance" which **is** reality. This allows us to theorize (and eventually manifest) things like **Resonant re-manifestation (Teleportation)** which are theoretically impossible in their "Geometric" or "Hypergraph" models.
 
 ---
